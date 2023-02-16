@@ -1,0 +1,50 @@
+= All =
+
+Math is a function that calculates various math problems. Values 1-3 are variables in that order. Set the unused variables to None.
+----
+== Math commands ==
+'''DON'T FORGET THE QUOTES IN ''ANY OF THESE.'''''
+
+"add", addition - use values x and y
+
+"sub", subtraction - use values x and y
+
+"mtp", multiplication - use values x and y
+
+"div", division - use values x and y
+
+"pwr", raise to the power of y - use values x and y
+
+"sqt", square root - use value x
+
+"abs", absolute value - use value x
+
+"neg", return negative - use value x
+
+"nlg", natural logarithm/logarithm of base ''e'' - use value x
+
+"l10", common logarithm/logarithm of base 10 - use value x
+
+"sin", sine of x divided by 180 times pi - use value x
+
+"cos", cosine of x divided by 180 times pi - use value x
+
+"tan", tangent of x divided by 180 times pi - use value x
+
+"asn", inverse sine of x, the result divided by pi and multiplied by 180 - use value x
+
+"acs", inverse cosine of x, the result divided by pi and multiplied by 180 - use value x
+
+"atn", arc tangent of x, the result divided by pi and multiplied by 180 - use value x
+
+"rnd", round - use value x
+
+"rdu", round up/ceiling - use value x
+
+"rdd", round down/floor - use value x
+
+"rmd", remainder/modulo - use value x and y
+
+"cst", constrain x, low y, high z - use value x, y, and z
+
+"rng", pick (pseudo)random number from x to y - use value x and y
