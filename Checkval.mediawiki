@@ -2,7 +2,7 @@
 Checkval is a boolean that detects the equality/inequality/et cetera of two values.
 ----
 The third value is what it's checking for.
-
+----
 For equality, type "===", don't forget the quotes.
 
 For inequality, type "!=!", don't forget the quotes.
