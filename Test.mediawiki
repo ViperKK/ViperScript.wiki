@@ -1,6 +1,8 @@
 = All =
 Ask is a simple if/then statement.
 
- The first value is the boolean, which if you aren't aware of already, is what defines true or false.
- The second value is what data gets outputted when the boolean is '''true'''.
- The third value is what data gets outputted when the boolean is '''false'''.
+The first value is the boolean, which if you aren't aware of already, is what defines true or false.
+
+The second value is what data gets outputted when the boolean is '''true'''.
+
+The third value is what data gets outputted when the boolean is '''false'''.
