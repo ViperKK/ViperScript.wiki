@@ -5,6 +5,7 @@ viper_ask() prints a string and allows the user to input something. The result i
 
 For example, this:
     viper_print(viper_ask("You hear echoes... "))
+    
 
 will result in this:
     You hear echoes... your text
