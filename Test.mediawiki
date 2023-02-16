@@ -1,5 +1,5 @@
 = All =
-Ask is a simple if/then statement.
+Test is a simple if/then statement.
 
 ----
 
