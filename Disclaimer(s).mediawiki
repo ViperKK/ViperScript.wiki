@@ -1,5 +1,0 @@
-= Syntax = 
-Although not explicitly included in titles, headings, and wording, please recall that all Viper functions have the prefix of:
-    viper_
-
-Please do NOT forget it.
