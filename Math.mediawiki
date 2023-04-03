@@ -1,6 +1,6 @@
 = All =
 
-Math is a function that calculates various math problems. Values 1-3 are variables in that order. Set the unused variables to None.
+Math is a function that calculates various math problems. Values 1-3 are variables in that order. Value 4 is the math you're doing. Set the unused variables to None.
 ----
 == Math commands ==
 '''DON'T FORGET THE QUOTES IN ''ANY OF THESE.'''''
