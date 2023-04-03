@@ -2,7 +2,7 @@
 Text examines and converts a string in certain ways. The first value is the type of examination/conversion you're doing, the second is the string, and the third and fourth are extra values. Set the unused values to None. 
 ***
 ## Text commands
-DON'T FORGET THE QUOTES IN **ANY OF THESE.**
+> DON'T FORGET THE QUOTES IN **ANY OF THESE.**
 
 "len", the length of the string - use value _string_
 
