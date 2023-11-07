@@ -2,9 +2,14 @@ As Viper is being heavily overhauled, changing the syntax entirely, the former a
 
 Let's get ready!
 
+== The most important rule to possibly exist ==
+Please recall that all legacy Viper functions have the prefix viper_
+
+Please do NOT forget it.
+
 == Print + Ask ==
 
-These are the simplest commands in Viper.
+These are the simplest commands in Legacy Viper (hereby just Viper).
 ----
 Print prints a string.
 
