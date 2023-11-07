@@ -68,7 +68,23 @@ Math is a function that calculates various math problems. Values 1-3 are variabl
 
 "rng", pick (pseudo)random number from x to y - use value x and y
 
+== Checkval ==
 
+Checkval is a boolean that detects the equality/inequality/et cetera of two values.
+----
+The third value is what it's checking for.
+----
+For equality, type "===", don't forget the quotes.
+
+For inequality, type "!=!", don't forget the quotes.
+
+For lesser than values, type "<<<", don't forget the quotes.
+
+For greater than values, type ">>>", don't forget the quotes.
+
+For less than or equal values, type "<=<". don't forget the quotes.
+
+For greater than or equal values, type ">=>". don't forget the quotes.
 
 == Test ==
 Test is a simple if/then statement.
