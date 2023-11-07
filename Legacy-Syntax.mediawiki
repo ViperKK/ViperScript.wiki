@@ -3,7 +3,7 @@ As Viper is being heavily overhauled, changing the syntax entirely, the former a
 Let's get ready!
 
 == The most important rule to possibly exist ==
-Please recall that all legacy Viper functions have the prefix viper_
+Please recall that all legacy Viper functions have the prefix <code>viper_</code>.
 
 Please do NOT forget it.
 
