@@ -68,6 +68,31 @@ Math is a function that calculates various math problems. Values 1-3 are variabl
 
 "rng", pick (pseudo)random number from x to y - use value x and y
 
+== Text==
+
+Text examines and converts a string in certain ways. The first value is the type of examination/conversion you're doing, the second is the string, and the third and fourth are extra values. Set the unused values to None. 
+----
+
+DON'T FORGET THE QUOTES IN **ANY OF THESE.**
+
+"len", the length of the string - use value ''string''
+
+"cnt", count the instances of ''extra 1'' in ''string'' - use values ''string'' and ''extra 1''
+
+"chr", find character number ''extra 1'' in ''string'' - use values ''string'' and ''extra 1''
+
+"rpl", replace all instances of ''extra 1'' with ''extra 2'' in ''string'' - use values ''string'', ''extra 1'' and ''extra 2''
+
+"ucs", make _string_ uppercase - use value ''string''
+
+"lcs", make _string_ lowercase - use value ''string''
+
+"tcs", make _string_ title case - use value ''string''
+
+"sbt", fetch the substring from characters ''extra 1'' to ''extra 2'' from ''string'' - use values ''string'', ''extra 1'' and ''extra 2''
+
+"rvs", reverse the order of the characters in ''string'' - use value ''string''
+
 == Checkval ==
 
 Checkval is a boolean that detects the equality/inequality/et cetera of two values.
