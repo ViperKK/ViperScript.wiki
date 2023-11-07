@@ -67,3 +67,16 @@ Math is a function that calculates various math problems. Values 1-3 are variabl
 "cst", constrain x, low y, high z - use value x, y, and z
 
 "rng", pick (pseudo)random number from x to y - use value x and y
+
+
+
+== Test ==
+Test is a simple if/then statement.
+
+----
+
+The first value is the boolean, which if you aren't aware of already, is what defines true or false.
+
+The second value is what data gets outputted when the boolean is '''true'''.
+
+The third value is what data gets outputted when the boolean is '''false'''.
