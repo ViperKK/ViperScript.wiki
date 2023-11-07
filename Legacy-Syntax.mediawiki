@@ -3,6 +3,7 @@ As Viper is being heavily overhauled, changing the syntax entirely, the former a
 Let's get ready!
 
 == Print + Ask ==
+
 These are the simplest commands in Viper.
 ----
 Print prints a string.
